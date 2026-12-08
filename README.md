@@ -1,7 +1,7 @@
 # Análise Exploratória de Dados — NovaMart
 
 **Aluno:** Gregório Agostinetto Santos  
-**Turma:** ____________________  
+**Turma:** I1D35
 **Data:** 08/12/2026
 
 ## Objetivo
